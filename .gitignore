@@ -5,6 +5,12 @@
 *.tfstate
 *.tfstate.*
 
+#  *.auto.tfvars files
+*.auto.tfvars
+
+# *.lock.hcl files
+*.lock.hcl
+
 # Crash log files
 crash.log
 crash.*.log
